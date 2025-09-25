@@ -1,0 +1,388 @@
+/* 🎨 Variables de colores y fuentes */
+:root {
+  --color-brand-red: #512c2a;
+  --color-brand-ochre: #f4e9d9;
+  --color-text-light: #ffffff;
+  --color-text-dark: #333333;
+
+  --font-serif: 'Playfair Display', serif;
+  --font-sans: 'Roboto', sans-serif;
+}
+
+/* 🔄 Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: var(--font-sans);
+  background: var(--color-brand-ochre);
+  color: var(--color-text-dark);
+  line-height: 1.6;
+  /* Patrón de fondo sutil */
+  background-image: url("data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='%23e0d6c5' fill-opacity='0.5' fill-rule='evenodd'%3E%3Cpath d='M0 0h10v10H0V0zm60 60H50v-10h10v10zM10 60h10v-10H10v10zm60 0h-10v-10h10v10zM0 50h10v-10H0v10zm60-50v10h-10V0h10zm-50 0v10h-10V0h10zm60-10v10h-10V-10h10z'/%3E%3C/g%3E%3C/svg%3E");
+  background-repeat: repeat;
+  background-attachment: fixed;
+}
+
+/* HEADER */
+.site-header {
+  background: var(--color-brand-red);
+  color: var(--color-text-light);
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 40px;
+  position: relative;
+  z-index: 10;
+}
+
+.logo-container {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.logo-img {
+  width: 100px;
+  border-radius: 50%;
+}
+
+.logo-text {
+  font-family: var(--font-serif);
+  font-size: 20px;
+  font-weight: bold;
+}
+
+.logo-subtext {
+  font-size: 16px;
+}
+
+/* NAV */
+.main-nav {
+  display: flex;
+  gap: 20px;
+}
+
+.nav-link {
+  font-size: 18px;
+  color: var(--color-text-light);
+  text-decoration: none;
+  transition: color 0.3s ease;
+}
+
+.nav-link:hover {
+  color: #ffd700;
+}
+
+/* NUEVO CONTENEDOR PRINCIPAL */
+.main-container {
+  max-width: 1200px;
+  margin: 40px auto;
+  /* Nuevo: Degradado sutil y sombra interna */
+  background: linear-gradient(135deg, #f7f3ed 0%, #ffffff 100%);
+  border-radius: 15px;
+  box-shadow: 
+    inset 0 0 10px rgba(0,0,0,0.05), /* Sombra interna para profundidad */
+    0 0 0 8px var(--color-brand-ochre), /* Borde exterior */
+    0 8px 16px rgba(0,0,0,0.1); /* Sombra exterior */
+  overflow: hidden;
+  position: relative;
+}
+
+/* HERO */
+.hero-section {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 30px 40px;
+  gap: 20px;
+  position: relative;
+  overflow: hidden;
+  padding-bottom: 80px;
+  background-color: transparent;
+}
+
+.hero-content {
+  text-align: center;
+  z-index: 1;
+}
+
+.hero-title {
+  font-family: var(--font-serif);
+  font-size: 80px;
+  color: var(--color-brand-red);
+  margin-bottom: 15px;
+}
+
+.cta-button {
+  background: var(--color-brand-red);
+  color: var(--color-text-light);
+  padding: 10px 20px;
+  font-weight: bold;
+  border-radius: 5px;
+  text-decoration: none;
+  transition: background 0.3s ease;
+}
+
+.cta-button:hover {
+  background: #a0403c;
+}
+
+.hero-image-container {
+  z-index: 2;
+}
+
+.hero-product-image {
+  width: 350px;
+  filter: drop-shadow(0 8px 10px rgba(0,0,0,0.2));
+}
+
+/* SECCIONES */
+.content-section {
+  padding: 40px 60px;
+  position: relative;
+  overflow: hidden;
+  z-index: 1;
+  background-color: transparent;
+}
+
+.section-title {
+  font-family: var(--font-serif);
+  font-size: 28px;
+  color: var(--color-brand-red);
+  margin-bottom: 20px;
+  text-align: center;
+}
+
+.sub-title {
+  font-size: 22px;
+  margin-top: 25px;
+  margin-bottom: 10px;
+}
+
+.content-section p {
+    margin-bottom: 1em;
+    line-height: 1.8;
+}
+
+.product-description h4 {
+  font-size: 22px;
+  margin-top: 15px;
+}
+
+/* Estilos para el nuevo diseño del producto */
+.product-description-flex {
+  display: flex;
+  align-items: center;
+  gap: 30px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.product-full-image {
+  width: 450px;
+  height: auto;
+  border-radius: 5px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+.product-description-text {
+  flex: 1;
+}
+
+/* Nuevas secciones de producto */
+.product-features-section {
+  text-align: center;
+  padding-top: 80px;
+  padding-bottom: 80px;
+  background-color: transparent;
+}
+
+.features-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+  gap: 25px;
+  margin-top: 30px;
+  max-width: 1200px;
+  margin-left: auto;
+  margin-right: auto;
+}
+
+.feature-box {
+  background: white;
+  padding: 25px;
+  border-radius: 15px;
+  box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+  text-align: left;
+  transition: transform 0.3s ease;
+}
+
+.feature-box:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+}
+
+.feature-box h3 {
+  font-family: var(--font-serif);
+  color: var(--color-brand-red);
+  margin-bottom: 15px;
+}
+
+.feature-box ul {
+  list-style: none;
+  padding-left: 0;
+}
+
+.feature-box li {
+  margin-bottom: 8px;
+}
+
+.survey-image {
+  max-width: 100%;
+  height: auto;
+  margin-bottom: 15px;
+  border-radius: 5px;
+}
+
+/* FOOTER */
+.site-footer {
+  background: var(--color-brand-red);
+  color: var(--color-text-light);
+  padding: 40px 20px;
+  text-align: center;
+  position: relative;
+  z-index: 10;
+}
+
+.footer-content {
+  display: flex;
+  justify-content: space-between;
+  flex-wrap: wrap;
+  gap: 20px;
+  max-width: 1100px;
+  margin: auto;
+  text-align: left;
+}
+
+.footer-title {
+  font-family: var(--font-serif);
+  margin-bottom: 10px;
+}
+
+.social-icons {
+  display: flex;
+  gap: 12px;
+  margin-top: 10px;
+}
+
+.social-icons img {
+  width: 45px;
+  height: auto;
+  transition: transform 0.3s ease;
+}
+
+.social-icons img:hover {
+    transform: scale(1.1);
+}
+
+/* Derechos */
+.rights-text {
+  margin-top: 20px;
+  font-size: 14px;
+  opacity: 0.8;
+}
+
+/* --- Elementos de diseño para romper la monotonía (Ondas) --- */
+.content-section::before,
+.content-section::after,
+.hero-section::before,
+.hero-section::after {
+    content: '';
+    position: absolute;
+    left: 0;
+    width: 100%;
+    height: 80px;
+    background-color: transparent;
+    z-index: 0;
+}
+
+.hero-section::after {
+    bottom: -1px;
+    background-color: white;
+    clip-path: ellipse(100% 60% at 50% 100%); 
+}
+
+#nosotros::before {
+    top: -1px;
+    background-color: white;
+    clip-path: ellipse(100% 60% at 50% 0%);
+}
+
+#nosotros::after {
+    bottom: -1px;
+    background-color: white;
+    clip-path: ellipse(100% 60% at 50% 100%);
+}
+
+.product-description-section::before {
+    top: -1px;
+    background-color: white;
+    clip-path: ellipse(100% 60% at 50% 0%);
+}
+
+.product-description-section::after {
+    bottom: -1px;
+    background-color: white;
+    clip-path: ellipse(100% 60% at 50% 100%);
+}
+
+.product-features-section::before {
+    top: -1px;
+    background-color: white;
+    clip-path: ellipse(100% 60% at 50% 0%);
+}
+
+.content-section > *, .hero-section > * {
+    position: relative;
+    z-index: 2;
+}
+
+/* 📱 Media Queries para Responsividad */
+@media (max-width: 768px) {
+  .site-header {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .hero-section {
+    flex-direction: column;
+    padding: 20px;
+  }
+
+  .hero-product-image {
+    width: 250px;
+  }
+
+  .main-nav {
+    flex-direction: column;
+    gap: 10px;
+    margin-top: 15px;
+  }
+  
+  .content-section {
+    padding: 30px 20px;
+  }
+
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+  }
+
+  .product-description-flex {
+    flex-direction: column;
+    text-align: center;
+  }
+}
